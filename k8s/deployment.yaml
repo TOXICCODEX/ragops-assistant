@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ragops
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ragops
+  template:
+    metadata:
+      labels:
+        app: ragops
+    spec:
+      containers:
+        - name: ragops
+          image: ghcr.io/toxiccodex/ragops-assistant:main
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8501
+          env:
+            - name: GEMINI_MODEL
+              valueFrom:
+                configMapKeyRef:
+                  name: ragops-config
+                  key: GEMINI_MODEL
+            - name: GEMINI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: gemini-secret
+                  key: GEMINI_API_KEY
+          readinessProbe:
+            httpGet:
+              path: /_stcore/health
+              port: 8501
+            initialDelaySeconds: 40
+            periodSeconds: 10
+          resources:
+            requests:
+              memory: "512Mi"
+              cpu: "250m"
+            limits:
+              memory: "1Gi"
