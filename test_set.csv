@@ -1,0 +1,21 @@
+# question | expected source keyword
+pod is in CrashLoopBackOff, what should I do? | pod-lifecycle
+my init container keeps failing, how do I debug it? | debug-init-containers
+what are the different pod lifecycle phases? | pod-lifecycle
+what happens when a pod is terminated? | pod-termination
+how does graceful shutdown work for a pod? | pod-termination
+what is a liveness probe? | probes
+how do readiness probes work? | probes
+what is a sidecar container? | sidecar-containers
+what are static pods? | static-pods
+how do user namespaces isolate pods? | user-namespaces
+what is a pod disruption? | disruptions
+how to monitor resource usage in a cluster? | resource-usage-monitoring
+how to troubleshoot kubectl commands that fail? | troubleshoot-kubectl
+how to debug a running pod? | debug-running-pod
+how to bake a chocolate cake | NONE
+who won the cricket world cup | NONE
+best pizza recipe | NONE
+how to learn guitar | NONE
+what is the weather in Delhi today | NONE
+how to invest in stocks | NONE

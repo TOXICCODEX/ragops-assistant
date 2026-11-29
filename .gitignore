@@ -1,0 +1,5 @@
+venv/
+k8s-website/
+chroma_db/
+__pycache__/
+.env

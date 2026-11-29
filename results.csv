@@ -1,0 +1,21 @@
+question,type,expected,top_distance,result
+"pod is in CrashLoopBackOff, what should I do?",in-scope,pod-lifecycle,0.68,PASS
+"my init container keeps failing, how do I debug it?",in-scope,debug-init-containers,0.74,PASS
+what are the different pod lifecycle phases?,in-scope,pod-lifecycle,0.67,PASS
+what happens when a pod is terminated?,in-scope,pod-termination,0.54,PASS
+how does graceful shutdown work for a pod?,in-scope,pod-termination,0.53,PASS
+what is a liveness probe?,in-scope,probes,0.95,PASS
+how do readiness probes work?,in-scope,probes,0.80,PASS
+what is a sidecar container?,in-scope,sidecar-containers,0.86,PASS
+what are static pods?,in-scope,static-pods,0.73,PASS
+how do user namespaces isolate pods?,in-scope,user-namespaces,0.58,PASS
+what is a pod disruption?,in-scope,disruptions,0.56,PASS
+how to monitor resource usage in a cluster?,in-scope,resource-usage-monitoring,0.73,PASS
+how to troubleshoot kubectl commands that fail?,in-scope,troubleshoot-kubectl,0.65,PASS
+how to debug a running pod?,in-scope,debug-running-pod,0.59,PASS
+how to bake a chocolate cake,out-of-scope,NONE,1.76,PASS
+who won the cricket world cup,out-of-scope,NONE,1.71,PASS
+best pizza recipe,out-of-scope,NONE,1.79,PASS
+how to learn guitar,out-of-scope,NONE,1.77,PASS
+what is the weather in Delhi today,out-of-scope,NONE,1.78,PASS
+how to invest in stocks,out-of-scope,NONE,1.77,PASS
